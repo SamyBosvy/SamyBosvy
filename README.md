@@ -1,8 +1,12 @@
 ### Hi, I'm Samy 👋
 
-Complaints and compliance specialist with 6.5 years in regulated payments, fintech and iGaming (Square/Block, Azimo, PokerStars). Law degree, native French and English.
+Complaints, compliance and customer operations specialist with 6 years in regulated payments, fintech and iGaming (Square/Block, Azimo, PokerStars). Law degree, native French and English.
 
 I'm building the technical side of compliance and support work: querying data, analysing complaints trends, and understanding how payments systems fit together. On the side, I build apps with AI.
+
+## 🧾 Support & complaints work
+
+- **[Northwind Payments Support Desk](https://github.com/SamyBosvy/jira-support-desk)**: a customer support and complaints desk for a fictional fintech, built in Jira Service Management and modelled on the EU/UK complaints process I ran at Square/Block. Four request types with tailored intake forms, PSD2-based SLA timers, escalation queues and an automated acknowledgement, tested end to end with 12 tickets.
 
 ## 🛠️ Apps I've built
 
@@ -30,6 +34,6 @@ I'm building the technical side of compliance and support work: querying data, a
 
 ## 📚 Learning
 
-SQL · Excel · Power BI · APIs (Postman) · Jira Service Management · payments infrastructure · generative AI (working towards Google Cloud Generative AI Leader)
+SQL · Excel / Power Query · Power BI · Zendesk · Fin (Intercom) · n8n · AML / KYC
 
-📍 Based in Australia, returning to Europe · 📫 [LinkedIn](https://www.linkedin.com/in/samy-bosvy/)
+📍 Based in Australia, returning to Europe in 2027 · 📫 [LinkedIn](https://www.linkedin.com/in/samy-bosvy/)
