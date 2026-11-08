@@ -1,12 +1,12 @@
 ### Hi, I'm Samy 👋
 
-Complaints, compliance and customer operations specialist with 6 years in regulated payments, fintech and iGaming (Square/Block, Azimo, PokerStars). Law degree, native French and English.
+Customer operations specialist with 6+ years in fintech, payments, SaaS and licensed gaming (Square/Block, PokerStars, Azimo): customer success, senior escalations and regulated complaints. Law degree, native French and English.
 
-I'm building the technical side of compliance and support work: querying data, analysing complaints trends, and understanding how payments systems fit together. On the side, I build apps with AI.
+I'm building the technical side of support and compliance work: AI support agents, support tooling, data, and how payment systems fit together. On the side, I build apps with AI.
 
-## 🧾 Support & complaints work
+## 🧾 Support tools I've built
 
-- **[Northwind Payments Support Desk](https://github.com/SamyBosvy/jira-support-desk)**: a customer support and complaints desk for a fictional fintech, built in Jira Service Management and modelled on the EU/UK complaints process I ran at Square/Block. Four request types with tailored intake forms, PSD2-based SLA timers, escalation queues and an automated acknowledgement, tested end to end with 12 tickets.
+- **[Northwind Payments Support Desk](https://github.com/SamyBosvy/jira-support-desk)**: a customer support desk for a fictional fintech, built in Jira Service Management. Four request types (enquiries, technical issues, payment disputes, complaints) with tailored intake forms, SLA timers per type, escalation queues and an automated acknowledgement, tested end to end with 12 tickets.
 
 ## 🛠️ Apps I've built
 
@@ -32,8 +32,12 @@ I'm building the technical side of compliance and support work: querying data, a
 
 - **Bloom**: mindfulness and meditation app with guided sessions, mood tracking and journaling
 
+## 🎓 Certified
+
+Fin Expert Certification, Intercom (55/55) · Atlassian: Jira, Jira Service Management and Confluence learning paths · Elements of AI · Anthropic AI Fluency
+
 ## 📚 Learning
 
-SQL · Excel / Power Query · Power BI · Zendesk · Fin (Intercom) · n8n · AML / KYC
+SQL · Excel / Power Query · Power BI · Zendesk · n8n · AML / KYC
 
-📍 Based in Australia, returning to Europe in 2027 · 📫 [LinkedIn](https://www.linkedin.com/in/samy-bosvy/)
+📫 [LinkedIn](https://www.linkedin.com/in/samy-bosvy/)
