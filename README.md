@@ -8,18 +8,18 @@ I work across customer success, complaints and compliance (KYC/AML). I build wor
 
 ## 🧾 Northwind Payments: tools I've built
 
-- **[Northwind Payments Support Desk](https://github.com/SamyBosvy/jira-support-desk)**: the customer support desk, built in Jira Service Management. Four request types (enquiries, technical issues, payment disputes, complaints) with tailored intake forms, SLA timers per type, escalation queues and an automated acknowledgement, tested end to end with 12 tickets.
+- **[Northwind Payments Support Desk](https://github.com/SamyBosvy/jira-support-desk)**: the customer support desk, built in Jira Service Management. Four request types (enquiries, technical issues, payment disputes, complaints) with tailored intake forms, SLA timers per type, escalation queues and an automated acknowledgement, tested end to end with 12 tickets. Plus a **[Zendesk AI layer](https://github.com/SamyBosvy/jira-support-desk/blob/main/zendesk-ai/README.md)**: a customer-facing AI agent with complaint escalation, AI triage routing chargebacks to specialists, and an agent copilot following a written procedure ([4-minute video walkthrough](https://www.loom.com/share/efe43e99766047f5a5f98fccb617a0f5)).
 - **Next:** KYC Desk, a merchant case-review simulator in French (UBO structures, EDD triggers, sanctions/PEP hits, risk-rating memos), then Vitals, customer health and expansion for a merchant portfolio.
 
 ## 🎓 Certified
 
-- **Support and AI:** Intercom Certified, *Designing and implementing a conversational framework for support teams* (Fin, 55/55) · Elements of AI (University of Helsinki) · Anthropic AI Fluency
+- **Support and AI:** Intercom Certified, *Designing and implementing a conversational framework for support teams* (Fin, 55/55) · Zendesk AI Practitioner · Elements of AI (University of Helsinki) · Anthropic AI Fluency
 - **Customer success:** Gainsight CS Skills (Durable Growth Playbook) · Gainsight Digital Customer Success
 - **Tools and compliance:** Atlassian Jira, Jira Service Management and Confluence learning paths · GDPR (LinkedIn Learning)
 
 ## 📚 Learning now
 
-SQL on my own app data · Salesforce Trailhead (CRM basics) · Zendesk AI · AML/KYC and the French AML framework
+SQL on my own app data · Salesforce Trailhead (CRM basics) · AML/KYC and the French AML framework
 
 ## 🛠️ Personal projects
 
