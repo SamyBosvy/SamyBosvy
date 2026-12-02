@@ -23,7 +23,7 @@ SQL on my own app data · Salesforce Trailhead (CRM basics) · AML/KYC and the F
 
 ## 🛠️ Personal projects
 
-Invite-only apps I built for myself and friends in Lovable (code for [Tempo](https://github.com/SamyBosvy/tempo) and [Ascent](https://github.com/SamyBosvy/ascent) is public): **[Bloom](https://personal-stillness.lovable.app)** (mindfulness and mental-health app, privacy-first) · **[Tempo](https://focus-tempo.lovable.app)** (deep work and meeting prep from Google Calendar) · **[Ascent](https://ascenthigher.lovable.app)** (skill tracker with spaced-repetition flashcards) · **[Forge](https://forge-fueler.lovable.app)** (turns frustration into a matched task and a focus session).
+Invite-only apps I built for myself and friends in Lovable (code for [Tempo](https://github.com/SamyBosvy/tempo) and [Ascent](https://github.com/SamyBosvy/ascent) is public): **[Bloom](https://personal-stillness.lovable.app)** (mindfulness and mental-health app, privacy-first) · **[Tempo](https://focus-tempo.lovable.app)** (deep work and meeting prep from Google Calendar) · **[Ascent](https://ascenthigher.lovable.app)** (skill tracker with spaced-repetition flashcards).
 
 <details>
 <summary><b>Bloom</b>: how it works, with screenshots</summary>
@@ -72,23 +72,6 @@ A learning tracker where each skill is a climb. I use it to run my own learning 
   <img src="docs/screenshots/ascent/route.jpg" width="250" alt="Ascent: a route at Camp 3 with time and milestones" />
   <img src="docs/screenshots/ascent/review.jpg" width="250" alt="Ascent: flashcard review with Again, Hard, Good and Easy" />
   <img src="docs/screenshots/ascent/summit.jpg" width="250" alt="Ascent: route reaching the summit, asking to mark it summited" />
-</p>
-
-</details>
-
-<details>
-<summary><b>Forge</b>: how it works, with screenshots</summary>
-
-A mobile-first app that turns anger into action.
-
-- **Strike:** log what set you off and how intense it is on a slider.
-- **Forge:** get a physical, productive or calming task matched to your state, with a focus timer, then rate the intensity again to see the drop.
-- **Insights:** patterns over time and your top triggers.
-
-<p>
-  <img src="docs/screenshots/forge/strike.jpg" width="250" alt="Forge: logging a strike with the intensity slider" />
-  <img src="docs/screenshots/forge/forged.jpg" width="250" alt="Forge: intensity dropped from 10 to 3, Forged" />
-  <img src="docs/screenshots/forge/insights.jpg" width="250" alt="Forge: Insights with patterns and top triggers" />
 </p>
 
 </details>
