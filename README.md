@@ -1,6 +1,6 @@
 ### Hi, I'm Samy 👋
 
-Customer operations specialist with 6+ years in regulated fintech, payments and licensed gambling (Square/Block, Azimo, PokerStars). Promoted twice at Block, ending with two-plus years as EU/UK Complaints Manager. Law degree, native French and English.
+Customer operations specialist with 5+ years in regulated fintech, payments and licensed gambling (Square/Block, Azimo, PokerStars). Promoted twice at Block, ending with two-plus years as EU/UK Complaints Manager. Law degree, native French and English.
 
 **Track record:** 100% QA/CSAT · #1 in team for cross-sell · ~90 complex cases a month · SLA above 95%
 
@@ -9,7 +9,7 @@ I work across customer success, complaints and compliance (KYC/AML). I build wor
 ## 🧾 Northwind Payments: tools I've built
 
 - **[Northwind Payments Support Desk](https://github.com/SamyBosvy/jira-support-desk)**: the customer support desk, built in Jira Service Management. Four request types (enquiries, technical issues, payment disputes, complaints) with tailored intake forms, SLA timers per type, escalation queues and an automated acknowledgement, tested end to end with 12 tickets. Plus a **[Zendesk AI layer](https://github.com/SamyBosvy/jira-support-desk/blob/main/zendesk-ai/README.md)**: a customer-facing AI agent with complaint escalation, AI triage routing chargebacks to specialists, and an agent copilot following a written procedure ([4-minute video walkthrough](https://www.loom.com/share/efe43e99766047f5a5f98fccb617a0f5)).
-- **Next:** KYC Desk, a merchant case-review simulator in French (UBO structures, EDD triggers, sanctions/PEP hits, risk-rating memos), then Vitals, customer health and expansion for a merchant portfolio.
+- **Next:** KYC Desk, a bilingual (English/French) merchant case-review simulator (UBO structures, EDD triggers, sanctions/PEP hits, risk-rating memos), then Vitals, customer health and expansion for a merchant portfolio.
 
 ## 🎓 Certified
 
@@ -19,7 +19,7 @@ I work across customer success, complaints and compliance (KYC/AML). I build wor
 
 ## 📚 Learning now
 
-SQL on my own app data · Salesforce Trailhead (CRM basics) · AML/KYC and the French AML framework
+SQL on my own app data · [Salesforce Trailhead](https://www.salesforce.com/trailblazer/samybosvy) (CRM basics) · AML/KYC and the French AML framework
 
 ## 🛠️ Personal projects
 
