@@ -2,9 +2,11 @@
 
 Customer operations specialist with 5+ years in regulated fintech, payments and licensed gambling (Square/Block, Azimo, PokerStars). Promoted twice at Block, ending with two-plus years as EU/UK Complaints Manager. Law degree, native French and English.
 
+**📍 Relocating to Europe · open to roles from April 2027** (customer support and success, technical support, complaints, compliance, AI support operations)
+
 **Track record:** 100% QA/CSAT · #1 in team for cross-sell · ~90 complex cases a month · SLA above 95%
 
-I work across customer success, complaints and compliance (KYC/AML). I build working tools around one fictional fintech, **Northwind Payments**, to show how I'd run its support, complaints and risk operations end to end. Synthetic data only.
+I work across customer success, technical support, complaints and compliance (KYC/AML), and I build with AI: AI support layers (Zendesk AI agent, triage and agent copilot) and three apps shipped with an AI builder (Lovable). My support tools are built around one fictional fintech, **Northwind Payments**, to show how I'd run its support, complaints and risk operations end to end. Synthetic data only.
 
 ## 🧾 Northwind Payments: tools I've built
 
@@ -15,11 +17,11 @@ I work across customer success, complaints and compliance (KYC/AML). I build wor
 
 - **Support and AI:** Intercom Certified, *Designing and implementing a conversational framework for support teams* (Fin, 55/55) · Zendesk AI Practitioner · Elements of AI (University of Helsinki) · Anthropic AI Fluency
 - **Customer success:** Gainsight CS Skills (Durable Growth Playbook) · Gainsight Digital Customer Success
-- **Tools and compliance:** Atlassian Jira, Jira Service Management and Confluence learning paths · GDPR (LinkedIn Learning)
+- **Tools and compliance:** Atlassian Jira, Jira Service Management and Confluence learning paths · GDPR (LinkedIn Learning) · [Salesforce Trailhead](https://www.salesforce.com/trailblazer/samybosvy): CRM basics
 
 ## 📚 Learning now
 
-SQL on my own app data · [Salesforce Trailhead](https://www.salesforce.com/trailblazer/samybosvy) (CRM basics) · AML/KYC and the French AML framework
+SQL on my own app data · Salesforce Service Cloud (Agentforce Service) · APIs and webhooks for technical support · AML/KYC and the French AML framework
 
 ## 🛠️ Personal projects
 
