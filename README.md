@@ -29,6 +29,8 @@ SQL on my own app data · APIs and webhooks for technical support · AML/KYC and
 
 Invite-only apps I built for myself and friends in Lovable (code for [Tempo](https://github.com/SamyBosvy/tempo) and [Ascent](https://github.com/SamyBosvy/ascent) is public): **[Bloom](https://personal-stillness.lovable.app)** (mindfulness and mental-health app, privacy-first) · **[Tempo](https://focus-tempo.lovable.app)** (deep work and meeting prep from Google Calendar) · **[Ascent](https://ascenthigher.lovable.app)** (skill tracker with spaced-repetition flashcards).
 
+**[Ares](https://github.com/SamyBosvy/ares-whatsapp-assistant)**: my personal AI assistant on WhatsApp, set up with OpenClaw (open source) and Claude. The write-up covers model choice, access control, cost limits and what broke.
+
 <details>
 <summary><b>Bloom</b>: how it works, with screenshots</summary>
 
