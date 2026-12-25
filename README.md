@@ -2,8 +2,6 @@
 
 Customer operations specialist with 5+ years in regulated fintech, payments and licensed gambling (Square/Block, Azimo, PokerStars). Promoted twice at Block, ending with two-plus years as EU/UK Complaints Manager. Law degree, native French and English.
 
-**📍 Relocating to Europe · open to roles from April 2027** (customer support and success, technical support, complaints, compliance, AI support operations)
-
 **Track record:** 100% QA/CSAT · #1 in team for cross-sell · ~90 complex cases a month · SLA above 95%
 
 I work across customer success, technical support, complaints and compliance (KYC/AML), and I build with AI: AI support layers (Zendesk AI agent, triage and agent copilot) and six apps shipped with an AI builder (Lovable). My support tools are built around one fictional fintech, **Northwind Payments**, to show how I'd run its support, complaints and risk operations end to end. Synthetic data only.
