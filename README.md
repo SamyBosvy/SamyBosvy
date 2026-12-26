@@ -4,7 +4,7 @@ Customer operations specialist with 5+ years in regulated fintech, payments and 
 
 **Track record:** 100% QA/CSAT · #1 in team for cross-sell · ~90 complex cases a month · SLA above 95%
 
-I work across customer success, technical support, complaints and compliance (KYC/AML), and I build with AI: AI support layers (Zendesk AI agent, triage and agent copilot) and six apps shipped with an AI builder (Lovable). My support tools are built around one fictional fintech, **Northwind Payments**, to show how I'd run its support, complaints and risk operations end to end. Synthetic data only.
+I work across customer success, technical support, complaints and compliance (KYC/AML), and I build with AI: AI support layers (Zendesk AI agent, triage and agent copilot) and seven apps shipped with an AI builder (Lovable). My support tools are built around one fictional fintech, **Northwind Payments**, to show how I'd run its support, complaints and risk operations end to end. Synthetic data only.
 
 ## 🧾 Northwind Payments: tools I've built
 
@@ -12,16 +12,17 @@ I work across customer success, technical support, complaints and compliance (KY
 - **[Redress](https://redress.samybosvy.com)**: complaints management for EU and UK payment and e-money institutions, built on my work as EU/UK Complaints Manager at Block. PSD2 and FCA deadline clocks per customer country (15 business days, 35 with a holding response), final responses that name the right ombudsman, four-eyes QA, an append-only audit log and complaints MI, all enforced in the database. An AI triage copilot flags likely complaints and quotes why, but complaints and vulnerable customers always go to a person. Over 1,400 automated tests. [Live demo, one-click roles](https://redress.samybosvy.com) · [Case study](https://redress.samybosvy.com/case-study) · [Code](https://github.com/SamyBosvy/redress-complaints-manager)
 - **[KYC Desk](https://kycdesk.samybosvy.com/about)**: merchant onboarding (KYB) and transaction monitoring for an EU payments firm, in English and French. UBO calculation through ownership layers, sanctions/PEP/adverse-media screening, automatic EDD triggers, a weighted risk rating and a decision memo; six monitoring rules with explained alert priority and a rules lab (backtest, shadow run, second-person approval). Four-eyes approval, final-state locks and an append-only audit log are enforced in the database; AI drafts must cite numbered evidence and never decide. 156 automated tests. [Live demo, no sign-in](https://kycdesk.samybosvy.com) · [5-minute video](https://www.loom.com/share/91de0b3e4ca94cb88d75284183594a30) · [Code](https://github.com/SamyBosvy/kyc-desk-eu)
 - **[Vitals](https://vitals.samybosvy.com/about)**: customer success for a merchant portfolio. An explained 0–100 health score (payment volume trend, product adoption, support and complaints, engagement, billing and chargebacks), a ranked "Top 5 to act on today", renewal and churn-risk alerts with playbooks, expansion candidates, a renewal forecast and a value review per account. 129 automated tests. [Live demo, no sign-in](https://vitals.samybosvy.com/demo/today) · [4-minute video](https://www.loom.com/share/19a3df8e54e74a529558b1e9c4f861f2) · [Code](https://github.com/SamyBosvy/vitals)
+- **[Floodmark](https://floodmark.samybosvy.com/about)**: a merchant-risk desk for a payments company. Exposure and uncovered loss per merchant, an insolvency drill, a reserve and limit calculator, credit reviews with a committee memo, Visa and Mastercard dispute programmes with reason-code stages, card-testing simulations, and account closures with MATCH reporting. Two-person approvals, a 7-day data-freshness rule and an append-only audit log are enforced on the server and in the database; AI drafts text only, and every figure it cites is checked against its source. In English and French. [Live demo, no sign-in](https://floodmark.samybosvy.com) · [1-minute video](https://floodmark.samybosvy.com/floodmark-demo.mp4) · [Code](https://github.com/SamyBosvy/floodmark)
 
 ## 🎓 Certified
 
-- **Support and AI:** Intercom Certified, *Designing and implementing a conversational framework for support teams* (Fin, 55/55) · Zendesk AI Practitioner · Elements of AI (University of Helsinki) · Anthropic AI Fluency
+- **Support and AI:** Intercom Certified, *Designing and implementing a conversational framework for support teams* (Fin, 55/55) · Zendesk AI Practitioner · Elements of AI (University of Helsinki) · Anthropic (Claude Academy): AI Fluency, Claude Code in Action, Tool use with the Messages API
 - **Customer success:** Gainsight CS Skills (Durable Growth Playbook) · Gainsight Digital Customer Success
-- **Tools and compliance:** Atlassian Jira, Jira Service Management and Confluence learning paths · GDPR (LinkedIn Learning) · [Salesforce Trailhead](https://www.salesforce.com/trailblazer/samybosvy): CRM basics, Service Cloud and Agentforce Service (hands-on: service console, case processes, escalation rules, entitlements)
+- **Tools, risk and compliance:** Basel Institute on Governance, *Operational Analysis of Suspicious Transaction Reports* · Atlassian Jira, Jira Service Management and Confluence learning paths · GDPR (LinkedIn Learning) · [Salesforce Trailhead](https://www.salesforce.com/trailblazer/samybosvy): CRM basics, Service Cloud and Agentforce Service (hands-on: service console, case processes, escalation rules, entitlements)
 
 ## 📚 Learning now
 
-SQL on my own app data · APIs and webhooks for technical support · AML/KYC and the French AML framework
+SQL ([my first queries](https://github.com/SamyBosvy/redress-complaints-manager/blob/main/sql/queries/basics.sql) on Redress data) · Fraud and financial crime (EY Forensic & Integrity, Basel LEARN) · APIs and webhooks for technical support · AML/KYC and the French AML framework
 
 ## 🛠️ Personal projects
 
