@@ -1,10 +1,12 @@
 ### Hi, I'm Samy 👋
 
-Customer operations specialist with 5+ years in regulated fintech, payments and licensed gambling (Square/Block, Azimo, PokerStars). Promoted twice at Block, ending with two-plus years as EU/UK Complaints Manager. Law degree, native French and English.
+I build AI-powered tools for support, complaints and risk teams. I design the product, write the rules the AI builder has to follow, and test it until it holds up: seven apps shipped with Lovable, an MCP server that connects Claude to support data, AI support agents in Zendesk, and a personal AI assistant on WhatsApp.
 
-**Track record:** 100% QA/CSAT · #1 in team for cross-sell · ~90 complex cases a month · SLA above 95%
+**How I build:** controls live in the database, not just on the screen (four-eyes approval, append-only audit logs, row-level security) · AI drafts, a person decides · over 2,000 automated tests across the apps · synthetic data only.
 
-I work across customer success, technical support, complaints and compliance (KYC/AML), and I build with AI: AI support layers (Zendesk AI agent, triage and agent copilot) and seven apps shipped with an AI builder (Lovable). My support tools are built around one fictional fintech, **Northwind Payments**, to show how I'd run its support, complaints and risk operations end to end. Synthetic data only.
+**Stack:** TypeScript · React · PostgreSQL / Supabase · Lovable · Claude API and MCP (Python SDK) · Zendesk AI · Jira Service Management · SQL
+
+Most of it runs on one fictional fintech, **Northwind Payments**, built on what I learned running EU/UK complaints at Block.
 
 ## 🧾 Northwind Payments: tools I've built
 
