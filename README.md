@@ -35,6 +35,8 @@ Invite-only apps I built for myself and friends in Lovable (code for [Tempo](htt
 
 **[Ares](https://github.com/SamyBosvy/ares-whatsapp-assistant)**: my personal AI assistant on WhatsApp, set up with OpenClaw (open source) and Claude. The write-up covers model choice, access control, cost limits and what broke.
 
+**[Testing an AI chatbot over long conversations](https://github.com/SamyBosvy/ai-chatbot-long-conversation-test)**: a chatbot I built passed 18 of 18 single-message tests, then told visitors in long conversations that facts they'd given it were its own invention, including a guest's nut allergy. No automatic check caught it. The write-up covers how it was found, why it happened, the fix (65 to 75 of 75 good replies), a second AI set up as a checker, and what the test can't prove.
+
 <details>
 <summary><b>Bloom</b>: how it works, with screenshots</summary>
 
