@@ -1,6 +1,6 @@
 ### Hi, I'm Samy 👋
 
-I build AI-powered tools for support, complaints and risk teams. I design the product, write the rules the AI builder has to follow, and test it until it holds up: seven apps shipped with Lovable, an MCP server that connects Claude to support data, AI support agents in Zendesk, and a personal AI assistant on WhatsApp.
+I build AI-powered tools for support, complaints and risk teams. I design the product, write the rules the AI builder has to follow, and test it until it holds up: eight apps shipped with Lovable, an MCP server that connects Claude to support data, AI support agents in Zendesk, and a personal AI assistant on WhatsApp.
 
 **How I build:** controls live in the database, not just on the screen (four-eyes approval, append-only audit logs, row-level security) · AI drafts, a person decides · over 2,000 automated tests across the apps · synthetic data only.
 
@@ -18,6 +18,10 @@ Most of it runs on one fictional fintech, **Northwind Payments**, built on what 
 - **Northwind MCP server**: connects Claude to Northwind's support and risk data through the Model Context Protocol, written in Python with the official MCP SDK. Six tools: search complaints, check a complaint's PSD2 deadline, check merchant health, list transaction-monitoring alerts, draft a final response and propose an escalation. No tool can send, change or delete anything: drafts come back marked for human approval, and every call is logged. Runs in the Claude desktop app and online behind an API key.
 
 *The KYC Desk, Vitals and Floodmark live demos are paused for now; each one's video and code are linked above.*
+
+## 🪽 Mercury: an AI chatbot, tested in the open
+
+**[Mercury](https://mercury.samybosvy.com)** is an AI chatbot with a character, and the testing that shows whether he behaves. 42 single messages and four 15-turn conversations, automatic checks on every reply, a second AI scoring him for character, and a case file for each of the 11 faults found, with cause, fix and retest. Anyone can take the one-minute tour and read every result; chatting is by invitation. [Take the tour](https://mercury.samybosvy.com) · [How he was tested](https://mercury.samybosvy.com/tested) · [How he works](https://mercury.samybosvy.com/how)
 
 ## 🎓 Certified
 
