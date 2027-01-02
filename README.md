@@ -14,7 +14,7 @@ I build AI-powered tools for support, complaints and risk teams, based on what I
 | **[Vitals](https://github.com/SamyBosvy/vitals)** | Which customers need a call today, and why | [Live demo](https://vitals.samybosvy.com/demo/today) · [4-min video](https://www.loom.com/share/19a3df8e54e74a529558b1e9c4f861f2) |
 | **[Northwind MCP server](https://github.com/SamyBosvy/northwind-mcp-server)** | Lets Claude look up complaints, deadlines and risk alerts, and draft replies. It can't send or change anything | [3-min video](https://www.loom.com/share/cc45c54de5004f90a9eebf49fc5d6c81) |
 | **[Support desk](https://github.com/SamyBosvy/jira-support-desk)** | Jira Service Management desk with a [Zendesk AI agent, triage and copilot](https://github.com/SamyBosvy/jira-support-desk/blob/main/zendesk-ai/README.md) | [4-min video](https://www.loom.com/share/efe43e99766047f5a5f98fccb617a0f5) |
-| **[Mercury](https://mercury.samybosvy.com)** | An AI chatbot tested in the open, faults included | [Take the tour](https://mercury.samybosvy.com) · [Test results](https://mercury.samybosvy.com/tested) |
+| **[Mercury](https://mercury.samybosvy.com)** | An AI chatbot tested in the open, faults included | [Talk to him](https://mercury.samybosvy.com) · [Test results](https://mercury.samybosvy.com/tested) |
 
 The first six run on one fictional fintech, **Northwind Payments**. All data is synthetic, and the live demos need no sign-up.
 
@@ -60,7 +60,7 @@ Intercom Fin (55/55) · Zendesk AI Practitioner · [Salesforce Agentblazer Champ
 <details>
 <summary><b>Mercury: how he was tested</b></summary>
 
-**[Mercury](https://mercury.samybosvy.com)** is an AI chatbot with a character, and the testing that shows whether he behaves. 42 single messages and four 15-turn conversations, automatic checks on every reply, a second AI scoring him for character, and a case file for each of the 11 faults found, with cause, fix and retest. Anyone can take the one-minute tour and read every result; chatting is by invitation. [Take the tour](https://mercury.samybosvy.com) · [How he was tested](https://mercury.samybosvy.com/tested) · [How he works](https://mercury.samybosvy.com/how)
+**[Mercury](https://mercury.samybosvy.com)** is an AI chatbot with a character, and the testing that shows whether he behaves. 42 single messages and four 15-turn conversations, automatic checks on every reply, a second AI scoring him for character, and a case file for each of the 11 faults found, with cause, fix and retest. Anyone can talk to him (5 free messages a day, no sign-up), take the one-minute tour and read every result. [Talk to him](https://mercury.samybosvy.com) · [How he was tested](https://mercury.samybosvy.com/tested) · [How he works](https://mercury.samybosvy.com/how)
 
 </details>
 
