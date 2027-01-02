@@ -27,7 +27,7 @@ Most of it runs on one fictional fintech, **Northwind Payments**, built on what 
 
 - **Support and AI:** Intercom Certified, *Designing and implementing a conversational framework for support teams* (Fin, 55/55) · Zendesk AI Practitioner · Elements of AI (University of Helsinki) · Anthropic (Claude Academy): AI Fluency, Claude Code in Action, Tool use with the Messages API, Build an MCP server
 - **Customer success:** Gainsight CS Skills (Durable Growth Playbook) · Gainsight Digital Customer Success
-- **Tools, risk and compliance:** Basel Institute on Governance, *Operational Analysis of Suspicious Transaction Reports* and *Open-source Intelligence (OSINT)* · Atlassian Jira, Jira Service Management and Confluence learning paths · GDPR (LinkedIn Learning) · [Salesforce Trailhead](https://www.salesforce.com/trailblazer/samybosvy): CRM basics, Service Cloud and Agentforce Service (hands-on: service console, case processes, escalation rules, entitlements)
+- **Tools, risk and compliance:** Basel Institute on Governance, *Operational Analysis of Suspicious Transaction Reports* and *Open-source Intelligence (OSINT)* · Atlassian Jira, Jira Service Management and Confluence learning paths · GDPR (LinkedIn Learning) · [Salesforce Trailhead](https://www.salesforce.com/trailblazer/samybosvy): Agentblazer Champion 2026 (AI agents in Agentforce: service and employee agents, rules and action filters, trust layer), CRM basics, Service Cloud and Agentforce Service (hands-on: service console, case processes, escalation rules, entitlements)
 
 ## 📚 Learning now
 
